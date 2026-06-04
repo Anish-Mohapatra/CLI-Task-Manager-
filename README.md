@@ -14,7 +14,7 @@ Storage: JSON (no database required)
 Libraries: json, os, datetime (all built-in)
 ⚙️ Installation & Setup
 Clone the repository
-git clone https://github.com/your-username/cli-task-manager.git
+git clone https://github.com/Anish-Mohapatra/cli-task-manager.git
 cd cli-task-manager
 Run the app (No external libraries needed!)
 python task_manager.py
